@@ -80,6 +80,9 @@ resource appInsightsConnection 'Microsoft.CognitiveServices/accounts/projects/co
   parent: foundryProject
   properties: {
     category: 'AppInsights'
+    metadata: {
+      ResourceId: appInsightsResourceId
+    }
     target: appInsightsResourceId
     authType: 'ApiKey'
     credentials: {
